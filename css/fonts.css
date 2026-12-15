@@ -1,0 +1,6 @@
+/* Figtree and Fraunces, served from this site so the lesson makes no outside requests.
+   Both are under the SIL Open Font Licence 1.1 (see ../fonts/LICENSE-*.txt). Latin subset. */
+@font-face{font-family:"Figtree";font-style:normal;font-display:swap;font-weight:300 900;src:url("../fonts/figtree-latin-wght-normal.woff2") format("woff2-variations")}
+@font-face{font-family:"Figtree";font-style:italic;font-display:swap;font-weight:300 900;src:url("../fonts/figtree-latin-wght-italic.woff2") format("woff2-variations")}
+@font-face{font-family:"Fraunces";font-style:normal;font-display:swap;font-weight:100 900;src:url("../fonts/fraunces-latin-opsz-normal.woff2") format("woff2-variations")}
+@font-face{font-family:"Fraunces";font-style:italic;font-display:swap;font-weight:100 900;src:url("../fonts/fraunces-latin-opsz-italic.woff2") format("woff2-variations")}

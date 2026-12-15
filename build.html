@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>How it’s built · The First Ten Reps</title>
+<link rel="icon" href="data:,">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/site.css">
+<script src="shell.js" defer></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html">The First Ten Reps</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="lesson.html">The lesson</a></li>
+        <li><a href="explore.html">The 3D model</a></li>
+        <li><a href="library.html">Asset library</a></li>
+        <li><a href="system.html">Design system</a></li>
+        <li><a href="build.html" aria-current="page">How it’s built</a></li>
+        <li><a href="design.html">Design and storyboard</a></li>
+        <li><a href="plan.html">Measurement</a></li>
+        <li><a href="sources.html">Sources and accessibility</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+  <header class="page-head">
+    <h1>How it’s built, and how it would be built for you</h1>
+    <p class="lede">I built this sample as a web page so you could open it from a link. For Merrithew it would be built in Articulate 360 and published as SCORM for Inspire360. This page shows how each part maps across, and what your team would receive.</p>
+    
+  </header>
+  <div class="page-body">
+    <nav class="toc" aria-label="On this page">
+      <p class="toc-title">On this page</p>
+      <ol><li><a href="#screen-by-screen">Screen by screen</a></li><li><a href="#the-3d-stage-inside-storyline">The 3D stage inside Storyline</a></li><li><a href="#what-the-lms-would-receive">What the LMS would receive</a></li><li><a href="#testing">Testing</a></li><li><a href="#what-your-team-would-receive">What your team would receive</a></li><li><a href="#accessibility-and-translation">Accessibility and translation</a></li></ol>
+    </nav>
+    <div class="content">
+<section class="sec" aria-labelledby="screen-by-screen">
+<h2 id="screen-by-screen">Screen by screen</h2>
+<div class="tbl-wrap"><table class="tbl tbl-screens"><thead><tr><th scope="col">Chapter</th><th scope="col">In Articulate 360, and what it reports</th></tr></thead><tbody><tr><th scope="row" data-label="Chapter">Your two o’clock</th><td data-label="In Articulate 360, and what it reports">Rise: a video block with a caption file, or a Storyline block if the shots need cue points. Reports: completion status becomes incomplete, and the location is saved so the learner can resume.</td></tr><tr><th scope="row" data-label="Chapter">One rep, from the inside</th><td data-label="In Articulate 360, and what it reports">Storyline: the 3D stage is a web object on one slide. Cue points on the narration fire a JavaScript trigger that moves the stage to the next view. Reports: the step reached, saved in cmi.location.</td></tr><tr><th scope="row" data-label="Chapter">Look around</th><td data-label="In Articulate 360, and what it reports">Storyline: the same web object in free play. The stage writes each finished job to a Storyline variable through the player’s JavaScript API, and the slide’s Next button waits for it. The six find-it items are practice, so they would be logged but not scored.</td></tr><tr><th scope="row" data-label="Chapter">Dev’s first reps</th><td data-label="In Articulate 360, and what it reports">Storyline: one slide with a layer for each piece of coaching. The learner’s choices come back from the 3D stage as variables. Practice only, so nothing counts toward the score.</td></tr><tr><th scope="row" data-label="Chapter">On your own</th><td data-label="In Articulate 360, and what it reports">Storyline: twelve scored checks. Each one is sent as a SCORM interaction with its id, type, the learner’s response, the result and the time taken, and it is tied to an objective for Seeing, Explaining or Responding. That is what lets the LMS report the score by skill.</td></tr><tr><th scope="row" data-label="Chapter">Take it with you</th><td data-label="In Articulate 360, and what it reports">Storyline results slide inside the Rise course. Reports: cmi.score.raw out of 12, success status passed at 10, completion status completed, and the one-question survey as a likert interaction. The observation card is an attachment block in Rise.</td></tr></tbody></table></div>
+</section>
+<section class="sec" aria-labelledby="the-3d-stage-inside-storyline">
+<h2 id="the-3d-stage-inside-storyline">The 3D stage inside Storyline</h2>
+<p>The 3D stage is a self-contained web object. In Storyline it sits on a slide, and a few lines of JavaScript pass messages both ways: the slide tells the stage which view to show, and the stage tells the slide what the learner selected. Storyline keeps the score, so the LMS sees an ordinary SCORM course.</p><p>If a program should stay inside Rise only, the same stage can be embedded as a Storyline block, or replaced with the recorded clips and labelled plates from the asset library.</p><p>Fonts, the 3D model and every other file are served from this site, so the lesson makes no requests to other hosts and runs the same inside an LMS.</p>
+</section>
+<section class="sec" aria-labelledby="what-the-lms-would-receive">
+<h2 id="what-the-lms-would-receive">What the LMS would receive</h2>
+<div class="tbl-wrap"><table class="tbl tbl-kv"><tbody><tr><th scope="row">Completion</th><td>Completed when the learner reaches the results screen.</td></tr><tr><th scope="row">Score</th><td>Out of 12, with a pass mark of 10.</td></tr><tr><th scope="row">Each check</th><td>Its id, the learner’s answer, right or wrong, and the time taken.</td></tr><tr><th scope="row">Skills</th><td>Three objectives, Seeing, Explaining and Responding, each with its own score.</td></tr><tr><th scope="row">Resume</th><td>The chapter and step the learner had reached.</td></tr></tbody></table></div>
+</section>
+<section class="sec" aria-labelledby="testing">
+<h2 id="testing">Testing</h2>
+<p>On client work I test a package in SCORM Cloud first, then in the real LMS as a learner: start, leave halfway, resume, fail, retry, pass, and check what the report shows each time. This sample’s SCORM package has only been tested on my own machine, against a local SCORM 2004 test page, and not yet in SCORM Cloud or an LMS. I haven’t published to Inspire360 before. I have published and tested SCORM on Moodle, Cornerstone, Brightspace, Docebo, TalentLMS, Absorb and LearnDash, and I would ask for a test course in Inspire360 in the first week.</p>
+</section>
+<section class="sec" aria-labelledby="what-your-team-would-receive">
+<h2 id="what-your-team-would-receive">What your team would receive</h2>
+<ul class="list"><li>The Storyline and Rise source files, with named layers, variables and triggers.</li><li>The course template and theme, with a short guide to starting a new course from them.</li><li>The asset library, with licences and credits recorded for each file.</li><li>All wording in one file per course, so a text change or a translation doesn’t mean reopening every slide.</li><li>A build log: what was published, where it was tested and what the test showed.</li><li>A one-page maintenance guide for the most likely changes.</li></ul>
+</section>
+<section class="sec" aria-labelledby="accessibility-and-translation">
+<h2 id="accessibility-and-translation">Accessibility and translation</h2>
+<p>The lesson is built to WCAG 2.1 AA, and I check against 2.2 AA. In the lesson, no text is baked into a picture or a 3D texture, so every word can be translated, and labels grow with the text. The labelled plates in the library do have their labels in the picture, which is why each one comes with an unlabelled copy. Narration has captions and a transcript.</p>
+</section>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Concept sample with fictional data. Not affiliated with Merrithew. The teaching points are simplified from published sources and have not had subject-expert review. Designed and built by Zulqar Nayen, December 2026.</p>
+  </div>
+</footer>
+</body>
+</html>

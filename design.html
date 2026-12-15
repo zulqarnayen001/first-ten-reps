@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Design · The First Ten Reps</title>
+<link rel="icon" href="data:,">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/site.css">
+<script src="shell.js" defer></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html">The First Ten Reps</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="lesson.html">The lesson</a></li>
+        <li><a href="explore.html">The 3D model</a></li>
+        <li><a href="library.html">Asset library</a></li>
+        <li><a href="system.html">Design system</a></li>
+        <li><a href="build.html">How it’s built</a></li>
+        <li><a href="design.html" aria-current="page">Design and storyboard</a></li>
+        <li><a href="plan.html">Measurement</a></li>
+        <li><a href="sources.html">Sources and accessibility</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+  <header class="page-head">
+    <h1>The First Ten Reps: design document</h1>
+    <p class="lede lede-small">A sample lesson by Zulqar Nayen, built for an application to Merrithew (Digital Learning Developer, freelance), December 2026. Concept sample with fictional people and a fictional studio. Not affiliated with Merrithew. The teaching points are simplified from the published sources on the Sources page and have not had subject-expert review. In a real project the content, scripts and expertise come from the Education Product team, and my job is the learning experience.</p>
+    <p class="head-link"><a class="btn btn-secondary" href="storyboard.html">Read the storyboard</a></p>
+  </header>
+  <div class="page-body">
+    <nav class="toc" aria-label="On this page">
+      <p class="toc-title">On this page</p>
+      <ol><li><a href="#the-business-problem">1. The business problem</a></li><li><a href="#why-footwork">2. Why footwork</a></li><li><a href="#the-learners">3. The learners</a></li><li><a href="#task-analysis-what-an-instructor-does-in-the-first-ten-reps">4. Task analysis: what an instructor does in the first ten reps</a></li><li><a href="#objectives">5. Objectives</a></li><li><a href="#curriculum-map">6. Curriculum map</a></li><li><a href="#assessment-blueprint">7. Assessment blueprint</a></li><li><a href="#interaction-plan">8. Interaction plan</a></li><li><a href="#accessibility-plan-wcag-2-1-aa-as-the-posting-asks-checked-against-2-2-aa">9. Accessibility plan (WCAG 2.1 AA, as the posting asks, checked against 2.2 AA)</a></li><li><a href="#how-it-would-be-built-for-merrithew">10. How it would be built for Merrithew</a></li><li><a href="#measurement-plan-summary">11. Measurement plan (summary)</a></li><li><a href="#what-i-could-see-from-outside-and-what-i-couldnt">12. What I could see from outside, and what I couldn’t</a></li></ol>
+    </nav>
+    <div class="content prose">
+<section class="sec" aria-labelledby="the-business-problem">
+<h2 id="the-business-problem">1. The business problem</h2>
+<p>Merrithew trains and certifies movement instructors around the world, and it is building three self-paced digital programs. The posting describes what those programs need: anatomy and movement content turned into “anatomical exploration exercises, flashcards, assessments, simulations”, with animation of “joint movement, muscle function, breathing mechanics and biomechanical relationships”, published as SCORM to the Inspire360 LMS, in a reusable template that an in-house team can maintain.</p>
+<p>The harder problem sits behind that list. Instructor education that stops at memorising names and exercise sequences leaves new instructors unsure what to do with a real body in front of them. Merrithew’s own practical exam asks candidates to analyse posture, cue, correct and modify. A self-paced course can’t put a client in the room, so the anatomy tends to stay on the page.</p>
+<p><strong>The goal of this sample:</strong> show that a self-paced lesson can take a trainee from “I can name the muscle” to “I can see what it’s doing in this client, and I know what to say”, for one exercise, in about twenty minutes.</p>
+</section>
+<section class="sec" aria-labelledby="why-footwork">
+<h2 id="why-footwork">2. Why footwork</h2>
+<p>Footwork is usually the first thing a client does on a reformer. It looks like a warm-up, and it is also the instructor’s first clear look at how the client moves: the hips and knees work through a full range against the springs while the pelvis and ribs are supposed to stay still. It is a good first lesson for three reasons.</p>
+<ul><li>The anatomy is clean: two joints opening together, the same muscles working in two different ways (out and home), and a set of stabilisers working without moving.</li><li>The common faults are visible and each one points back to anatomy: the pelvis tucking, the knees drifting in, the knees locking, the ribs lifting, the carriage banging home.</li><li>The equipment matters. Springs get heavier as they stretch, which changes where in the rep the work is.</li></ul>
+</section>
+<section class="sec" aria-labelledby="the-learners">
+<h2 id="the-learners">3. The learners</h2>
+<p>Instructor trainees working through a self-paced anatomy and reformer course before or between in-person training days. Most already teach some kind of movement. They have seen muscle charts. What they haven’t done much is watch a moving body and reason about it. They study on laptops and phones, often in short sessions, in many countries and languages.</p>
+</section>
+<section class="sec" aria-labelledby="task-analysis-what-an-instructor-does-in-the-first-ten-reps">
+<h2 id="task-analysis-what-an-instructor-does-in-the-first-ten-reps">4. Task analysis: what an instructor does in the first ten reps</h2>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">Step</th><th scope="col">What the instructor does</th><th scope="col">The easy miss</th></tr></thead><tbody><tr><th scope="row" data-label="Step">1</th><td data-label="What the instructor does">Sets the client up: springs, footbar, headrest, neutral pelvis, feet on the bar</td><td data-label="The easy miss">Treating the setup as housekeeping and missing that the start position already decides how far the hips must fold</td></tr><tr><th scope="row" data-label="Step">2</th><td data-label="What the instructor does">Chooses where to stand</td><td data-label="The easy miss">Standing in one spot for all ten reps, so half the faults are hidden</td></tr><tr><th scope="row" data-label="Step">3</th><td data-label="What the instructor does">Watches the joints: hips and knees opening and closing</td><td data-label="The easy miss">Watching the carriage, not the client</td></tr><tr><th scope="row" data-label="Step">4</th><td data-label="What the instructor does">Watches what should not move: pelvis, ribs, shoulders</td><td data-label="The easy miss">Seeing movement but not being able to say which part moved</td></tr><tr><th scope="row" data-label="Step">5</th><td data-label="What the instructor does">Works out what’s underneath: which muscles should be doing the job, and how</td><td data-label="The easy miss">Naming a muscle without knowing if it should be shortening, lengthening or holding</td></tr><tr><th scope="row" data-label="Step">6</th><td data-label="What the instructor does">Responds: one cue, or one change to range, tempo or load</td><td data-label="The easy miss">Reaching for “more spring” or a fixed position, which hides the fault</td></tr><tr><th scope="row" data-label="Step">7</th><td data-label="What the instructor does">Watches the next rep to see if it worked</td><td data-label="The easy miss">Moving on without checking</td></tr></tbody></table></div>
+</section>
+<section class="sec" aria-labelledby="objectives">
+<h2 id="objectives">5. Objectives</h2>
+<p><strong>Terminal objective.</strong> Given a client doing footwork on a reformer, the trainee chooses a useful place to stand, says which part of the body isn’t doing its job, explains what the joints and muscles underneath are doing, and picks a cue or change that addresses the cause.</p>
+<p><strong>Enabling objectives</strong></p>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">#</th><th scope="col">The trainee can</th><th scope="col">Taught in</th><th scope="col">Checked in</th></tr></thead><tbody><tr><th scope="row" data-label="#">1</th><td data-label="The trainee can">Name the parts of the reformer that set the load and the range</td><td data-label="Taught in">Watch, beat 1</td><td data-label="Checked in">Explore task; build notes</td></tr><tr><th scope="row" data-label="#">2</th><td data-label="The trainee can">Explain why the springs are lightest at the start of the press and heaviest at the far end</td><td data-label="Taught in">Watch, beat 2</td><td data-label="Checked in">Do, case 2</td></tr><tr><th scope="row" data-label="#">3</th><td data-label="The trainee can">Describe what the hip and knee do on the press and on the way home</td><td data-label="Taught in">Watch, beats 4 to 6</td><td data-label="Checked in">Explore; Do, cases 1 to 3</td></tr><tr><th scope="row" data-label="#">4</th><td data-label="The trainee can">Find the prime movers on an unlabelled model</td><td data-label="Taught in">Watch, beat 5; Explore</td><td data-label="Checked in">Find-it round</td></tr><tr><th scope="row" data-label="#">5</th><td data-label="The trainee can">Say whether a muscle is shortening, lengthening or holding at a given point in the rep</td><td data-label="Taught in">Watch, beats 5 to 7</td><td data-label="Checked in">Do, case 2</td></tr><tr><th scope="row" data-label="#">6</th><td data-label="The trainee can">Choose where to stand to see a given fault</td><td data-label="Taught in">Try, step 1</td><td data-label="Checked in">Do, cases 1 and 3</td></tr><tr><th scope="row" data-label="#">7</th><td data-label="The trainee can">Spot the pelvis tucking, the knees drifting in, the carriage banging home, and the knees locking with the ribs lifting</td><td data-label="Taught in">Try; Do</td><td data-label="Checked in">Do, all cases</td></tr><tr><th scope="row" data-label="#">8</th><td data-label="The trainee can">Match a cue or change to the cause, and check the next rep</td><td data-label="Taught in">Try, step 4</td><td data-label="Checked in">Do, all cases</td></tr></tbody></table></div>
+</section>
+<section class="sec" aria-labelledby="curriculum-map">
+<h2 id="curriculum-map">6. Curriculum map</h2>
+<p>The lesson follows Watch, Try, Do, with the support taken away in steps. Merrill’s First Principles and Gagné’s nine events are mapped chapter by chapter. The times are my estimates and include the time a learner spends exploring and answering.</p>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">Chapter</th><th scope="col">What happens</th><th scope="col">Merrill</th><th scope="col">Gagné</th><th scope="col">Support</th></tr></thead><tbody><tr><th scope="row" data-label="Chapter">Your two o’clock (film, 45 s)</th><td data-label="What happens">Claire, the instructor trainer, introduces Dev and the task</td><td data-label="Merrill">Problem-centred</td><td data-label="Gagné">1 Gain attention, 2 State the objective</td><td data-label="Support">Full</td></tr><tr><th scope="row" data-label="Chapter">One rep, from the inside (Watch, 3 min)</th><td data-label="What happens">A narrated 3D tour: the machine, the springs, the joints, the muscles, the stabilisers, the breath</td><td data-label="Merrill">Activation, Demonstration</td><td data-label="Gagné">3 Recall, 4 Present, 5 Guide</td><td data-label="Support">Full: narration, labels, camera moved for you</td></tr><tr><th scope="row" data-label="Chapter">Look around (Explore, 4 min)</th><td data-label="What happens">Five coached tasks on the 3D model, then a six-card “find it” round with labels off</td><td data-label="Merrill">Application</td><td data-label="Gagné">6 Elicit performance, 7 Feedback</td><td data-label="Support">Coach voice, “Show me where” on request</td></tr><tr><th scope="row" data-label="Chapter">Dev’s first reps (Try, 3 min)</th><td data-label="What happens">One fault, worked through with Claire: stand, mark, look underneath, respond, check</td><td data-label="Merrill">Application</td><td data-label="Gagné">5 Guide, 6 Elicit, 7 Feedback</td><td data-label="Support">Coach on every step; anatomy view open</td></tr><tr><th scope="row" data-label="Chapter">On your own (Do, 6 min)</th><td data-label="What happens">Three scored cases. The body shell only, like a real client. The anatomy appears as feedback after each decision. The third case is a new client</td><td data-label="Merrill">Application, Integration</td><td data-label="Gagné">8 Assess, 9 Transfer</td><td data-label="Support">None. A hint costs half a check</td></tr><tr><th scope="row" data-label="Chapter">Take it with you</th><td data-label="What happens">Results by skill, the observation card, what comes next</td><td data-label="Merrill">Integration</td><td data-label="Gagné">9 Retention and transfer</td><td data-label="Support">Job aid</td></tr></tbody></table></div>
+<p><strong>The one idea that drives the design:</strong> in Watch and Try the learner can see through the body. In Do they can’t, because a real instructor can’t. The anatomy comes back only as feedback, to show whether what they pictured was right.</p>
+</section>
+<section class="sec" aria-labelledby="assessment-blueprint">
+<h2 id="assessment-blueprint">7. Assessment blueprint</h2>
+<p>Twelve checks in the scored part, each scored on the first try. The pass mark is 10 of 12. A hint costs half a check.</p>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">Skill</th><th scope="col">Checks</th><th scope="col">What it shows</th></tr></thead><tbody><tr><th scope="row" data-label="Skill">Seeing: where to stand and which part isn’t right</th><td data-label="Checks">6</td><td data-label="What it shows">Objectives 6 and 7</td></tr><tr><th scope="row" data-label="Skill">Explaining: what the joints and muscles are doing</th><td data-label="Checks">3</td><td data-label="What it shows">Objectives 3 and 5</td></tr><tr><th scope="row" data-label="Skill">Responding: the cue or change</th><td data-label="Checks">3</td><td data-label="What it shows">Objective 8</td></tr></tbody></table></div>
+<p>Results are shown by skill, because “can see it but can’t explain it” and “can explain it but picks the wrong cue” need different follow-up. Wrong options are as long and as plausible as the right one, and the right answer’s position varies.</p>
+</section>
+<section class="sec" aria-labelledby="interaction-plan">
+<h2 id="interaction-plan">8. Interaction plan</h2>
+<p>Four screen kinds, each behaving the same way every time:</p>
+<ol><li><strong>Film.</strong> Photographic stills with a slow push-in and narration, a player bar, captions and a transcript.</li><li><strong>The 3D stage.</strong> The reformer and the anatomical figure. The learner can turn it, zoom, scrub the rep, switch layers (body shell, muscles, skeleton), switch labels on and off, and select any muscle. Every one of those has a keyboard and screen-reader route: view buttons, a slider, checkboxes and a muscle list.</li><li><strong>The coach panel.</strong> Claire’s line, the current task, and the choices. It sits beside the stage and is styled differently from it, so the learner always knows which side to act on.</li><li><strong>Cards.</strong> People, results and the job aid.</li></ol>
+</section>
+<section class="sec" aria-labelledby="accessibility-plan-wcag-2-1-aa-as-the-posting-asks-checked-against-2-2-aa">
+<h2 id="accessibility-plan-wcag-2-1-aa-as-the-posting-asks-checked-against-2-2-aa">9. Accessibility plan (WCAG 2.1 AA, as the posting asks, checked against 2.2 AA)</h2>
+<ul><li>Everything works from the keyboard, including turning the model, scrubbing and selecting muscles.</li><li>Nothing relies on colour alone: muscle states carry a word and a pattern as well as a colour.</li><li>Each fault has a written description, read out to screen readers, so a learner who can’t see the model can still do the reasoning.</li><li>Captions are on by default, with a transcript. Motion slows and camera moves cut when the system asks for reduced motion.</li><li>Where 3D isn’t available, the lesson switches to recorded clips of the same views.</li><li>The accessibility statement on the site says what was tested and what wasn’t.</li></ul>
+</section>
+<section class="sec" aria-labelledby="how-it-would-be-built-for-merrithew">
+<h2 id="how-it-would-be-built-for-merrithew">10. How it would be built for Merrithew</h2>
+<p>This sample is a web build so that a reviewer can open it from a link. For Merrithew it maps onto Articulate 360: Rise 360 for the lesson pages, Storyline 360 blocks for the scored cases, and the 3D stage as a web object inside a Storyline block, with completion and score reported through SCORM. The “How it’s built” page on the site sets this out screen by screen. The sample also comes as a SCORM 2004 package that reports completion, score and every check. Adding an exercise means a new animation clip and one data file. The code stays the same.</p>
+</section>
+<section class="sec" aria-labelledby="measurement-plan-summary">
+<h2 id="measurement-plan-summary">11. Measurement plan (summary)</h2>
+<p>This is a plan. There are no results yet. Level 1: one question at the end, “Could you use this with a client tomorrow?” Level 2: first-try score by skill, from the twelve checks. Level 3: practical-exam scores for observation and correction, compared for trainees who took the lesson and those who didn’t. Business measures: first-attempt pass rate on the practical exam, and instructor-trainer hours spent re-teaching anatomy in person. The plan sets no target numbers, because those should come from Merrithew’s own data.</p>
+</section>
+<section class="sec" aria-labelledby="what-i-could-see-from-outside-and-what-i-couldnt">
+<h2 id="what-i-could-see-from-outside-and-what-i-couldnt">12. What I could see from outside, and what I couldn’t</h2>
+<p>From public pages I could see the course structure, the exam format, the published principles and the equipment. I could not see Merrithew’s manuals, scripts, the Inspire360 setup or the three programs this role will build. The sample avoids their trademarks, course names and house terms for that reason, and uses generic anatomy and a generic reformer.</p>
+</section>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Concept sample with fictional data. Not affiliated with Merrithew. The teaching points are simplified from published sources and have not had subject-expert review. Designed and built by Zulqar Nayen, December 2026.</p>
+  </div>
+</footer>
+</body>
+</html>
